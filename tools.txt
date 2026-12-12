@@ -1,0 +1,4 @@
+Linux
+LibreOffice
+GIMP
+VLC
