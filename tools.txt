@@ -2,3 +2,4 @@ Linux
 LibreOffice
 GIMP
 VLC
+VLC
